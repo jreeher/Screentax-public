@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- The Screen Tax app reads this number and records it when someone accepts these Terms.
+       Raise it (and the app's CURRENT_TOS_VERSION) only for a material change. -->
+  <meta name="screentax-terms-version" content="5" />
   <title>Screen Tax — Terms of Service</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -95,15 +98,15 @@
   </div>
 
   <h2>4. Payment and Card Storage</h2>
-  <p>All payment processing is handled by <strong>Stripe</strong>, a third-party payment processor. Screen Tax does not store your full card number, CVV, or billing address. The App retains only your Stripe Customer ID, the last four digits of your card, and your card brand for display purposes.</p>
+  <p>All payment processing is handled by <strong>Stripe</strong>, a third-party payment processor. Screen Tax does not store your full card number, CVV, or billing address. The App retains only your Stripe Customer ID, the last four digits of your card, and your card brand for display purposes. Your Customer ID is used only to process your monthly charges. By using the App, you also agree to Stripe's Terms of Service.</p>
   <p>By providing your payment information, you authorize Invert LLC to charge your card on the 3rd of each month for the previous month's usage, as described above, until you stop charges or uninstall the App. When you save a card, a record of this authorization (the Terms version you accepted and the time) is kept with Stripe.</p>
-  <p>If a charge fails, the App retries it automatically once a day, up to five more times. If every attempt fails, the charge is marked as failed and no further automatic attempts are made; you can still retry it manually from the App's Settings. If your card's issuer says a card must not be charged again (for example, it was reported lost or stolen), automatic retries stop immediately and you will be asked to update your card.</p>
+  <p>If a charge fails, the App notifies you and retries it automatically once a day, up to five more times. If every attempt fails, the charge is marked as failed and no further automatic attempts are made; you can still retry it manually from the App's Settings. If your card's issuer says a card must not be charged again (for example, it was reported lost or stolen), automatic retries stop immediately and you will be asked to update your card.</p>
   <p><strong>Screen Tax credit:</strong> each new installation of the App starts with $5.00 of promotional credit. Credit pays a month&rsquo;s total before anything is charged to your card, and only the amount left after credit is charged (a remainder under the $0.50 minimum is not charged). Credit has no cash value, cannot be transferred, refunded or exchanged, and is stored only on your device: it is not restored if you clear the App&rsquo;s data, reinstall it, or move to a new phone. We may change or end promotional credit for future installations.</p>
   <p>When you save a card you give an email address. Stripe sends a receipt there for every charge, and we email you a copy of these charge terms and how to cancel, then a reminder once a year while charges are active. You can change the address in the App under Settings &rarr; Payment.</p>
   <p>Screen Tax has no user accounts. Your payment method is linked to this installation of the App; if you reinstall, you will need to add your card again. See our <a href="privacy.html">Privacy Policy</a> for what information is handled.</p>
 
   <h2>5. Where Your Money Goes</h2>
-  <p>Your charges are paid to Invert LLC, the company that makes Screen Tax, and Invert LLC keeps the money. Each charge is the fee you agreed to pay for going over the limits you set. Invert LLC pays Stripe's processing fees, so they're never added to your charge.</p>
+  <p>Your charges are paid to Invert LLC, the company that makes Screen Tax. Each charge is the fee you agreed to pay for going over the limits you set. Invert LLC pays Stripe's processing fees, so they're never added to your charge.</p>
 
   <h2>6. Refunds</h2>
   <p>All charges are eligible for a full refund upon request within <strong>7 days</strong> of the original charge date. To request a refund, email <a href="mailto:admin@screen-tax.com">admin@screen-tax.com</a> from the address associated with your account. Refund requests submitted after the 7-day window may be considered at Invert LLC's discretion.</p>
@@ -126,7 +129,7 @@
   <p>To the fullest extent permitted by applicable law, Invert LLC, the operator of Screen Tax, shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the App. Our total liability to you for any claim shall not exceed the amount charged to your card in the month to which the claim relates, and in no event more than $25.00.</p>
 
   <h2>11. Changes to These Terms</h2>
-  <p>We may update these Terms from time to time. If we make material changes, we will notify you within the App. Continued use of Screen Tax after changes take effect constitutes acceptance of the revised Terms.</p>
+  <p>We may update these Terms from time to time. If we make material changes, the App will ask you to review and accept them.</p>
 
   <h2>12. Governing Law</h2>
   <p>These Terms are governed by the laws of the State of Oregon, without regard to conflict of law principles.</p>
